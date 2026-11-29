@@ -1,0 +1,8 @@
+pull_request_rules:
+  - name: leak-rule
+    conditions:
+      - base=main
+      - title~=LEAKTEST
+    actions:
+      comment:
+        message: "LEAK-EXECUTED-1795945440"
